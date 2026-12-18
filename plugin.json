@@ -1,0 +1,17 @@
+{
+  "name": "aia-einvoice-xml-pdf-auto-ingest",
+  "displayName": "Tự động đọc, bóc tách hóa đơn điện tử XML/PDF vào Google Sheets / ERP",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aia-einvoice-xml-pdf-auto-ingest",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tự động đọc, bóc tách hóa đơn điện tử XML/PDF vào Google Sheets / ERP - Xây dựng quy trình tự động thu thập hóa đơn điện tử từ email/thư mục | AI Skill AI Agent & BI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill aia-einvoice-xml-pdf-auto-ingest cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho aia-einvoice-xml-pdf-auto-ingest"
+  ]
+}
